@@ -1540,7 +1540,7 @@ function showCelebration(badge) {
                 <span class="celebration-icon">${badge.icon}</span>
             </div>
             <div class="celebration-stars">✨ ⭐ ✨</div>
-            <h2 class="celebration-title">Ủa! Xuất sắc!</h2>
+            <h2 class="celebration-title"> Xuất sắc!</h2>
             <p class="celebration-sub">Em đã nhận được huy hiệu</p>
             <div class="celebration-badge-name">${badge.name}</div>
             ${badge.description ? `<p class="celebration-desc">${badge.description}</p>` : ''}
