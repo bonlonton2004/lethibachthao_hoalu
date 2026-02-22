@@ -1,0 +1,22 @@
+{
+  "name": "Em Học Tự Lập",
+  "short_name": "Tự Lập",
+  "description": "Ứng dụng giáo dục kỹ năng sống cho học sinh lớp 3 - Tiểu học Hoa Lư Đà Nẵng",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#E0F7FA",
+  "theme_color": "#FF70A6",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192/FF70A6/FFFFFF?text=TL",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512/FF70A6/FFFFFF?text=TL",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
